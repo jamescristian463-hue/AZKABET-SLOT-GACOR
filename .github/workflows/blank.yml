@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Official Landing Page</title>
+
+    <script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+      ttq.load('D5P02E3C77UF9FT34IS0');
+      ttq.page();
+    }(window, document, 'ttq');
+    </script>
+
+    <style>
+        body {
+            background-color: #000;
+            background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png'); /* Pola halus background */
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* Kotak Utama */
+        .main-card {
+            background: rgba(15, 15, 15, 0.95);
+            border: 2px solid #f1c40f;
+            border-radius: 20px;
+            width: 380px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 0 30px rgba(241, 196, 15, 0.2);
+            position: relative;
+        }
+
+        .header-title {
+            color: #f1c40f;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .promo-banner {
+            width: 100%;
+            border-radius: 10px;
+            border: 1px solid #444;
+            margin-bottom: 15px;
+        }
+
+        /* Tombol */
+        .btn-container {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .action-btn {
+            flex: 1;
+            padding: 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: 0.3s;
+            display: block;
+        }
+
+        .btn-daftar {
+            background: linear-gradient(180deg, #ffee58 0%, #fbc02d 100%);
+        }
+
+        .btn-login {
+            background: linear-gradient(180deg, #ffa726 0%, #f57c00 100%);
+        }
+
+        .action-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 238, 88, 0.4);
+        }
+
+        .footer-info {
+            color: #888;
+            font-size: 11px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-card">
+        <div class="header-title">LOGIN BANDAR TERPERCAYA</div>
+        
+        <img src="https://via.placeholder.com/350x350/222/f1c40f?text=MASUKKAN+GAMBAR+DISINI" class="promo-banner" alt="Promo Image">
+
+        <p style="color: #f1c40f; font-size: 13px; font-weight: bold;">
+            Daftar Gampang, Main Nyaman, Withdraw Kilat!
+        </p>
+
+        <div class="btn-container">
+            <a href="LINK_DAFTAR_KAMU" class="action-btn btn-daftar">DAFTAR</a>
+            <a href="LINK_LOGIN_KAMU" class="action-btn btn-login">LOGIN</a>
+        </div>
+
+        <div class="footer-info">
+            SEO Official Site © All Rights Reserved. <br>
+            <a href="#" style="color: #666; text-decoration: none;">Kebijakan Privasi</a> | <a href="#" style="color: #666; text-decoration: none;">Syarat & Ketentuan</a>
+        </div>
+    </div>
+
+</body>
+</html>
